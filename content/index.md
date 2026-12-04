@@ -1,5 +1,5 @@
 ---
-title: SPECTRUM
+title: student wiki
 publish: true
 ---
 
