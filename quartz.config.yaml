@@ -112,7 +112,7 @@ plugins:
       theme: default
       mode: both
   - source: "@quartz-community/explicit-publish"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/unlisted-pages"
     enabled: true
     options: {}
