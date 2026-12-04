@@ -1,3 +1,7 @@
+---
+title: SPECTRUM
+publish: true
+---
 
 Hello welcome to Spectum!
 
